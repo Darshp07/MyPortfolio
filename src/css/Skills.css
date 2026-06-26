@@ -1,0 +1,115 @@
+.skills {
+
+    padding: 120px 10%;
+
+}
+
+.skills h2 {
+
+    text-align: center;
+
+    font-size: 45px;
+
+    margin-bottom: 60px;
+
+}
+
+.skills-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+
+}
+
+.skill-card {
+
+    background: #ffffff10;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    transition: .4s;
+
+    backdrop-filter: blur(10px);
+
+}
+
+.skill-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 40px rgba(99, 102, 241, .3);
+
+}
+
+.skill-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+}
+
+.progress {
+
+    height: 10px;
+
+    background: #1e293b;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+.progress-fill {
+
+    height: 100%;
+
+    background: linear-gradient(90deg,
+
+            #38bdf8,
+
+            #8b5cf6);
+
+    border-radius: 20px;
+
+    animation: fill 2s ease;
+
+}
+
+@keyframes fill {
+
+    0% {
+
+        width: 0;
+
+    }
+
+}
+
+@media(max-width:900px) {
+
+    .skills-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .skills h2 {
+
+        font-size: 35px;
+
+    }
+
+}

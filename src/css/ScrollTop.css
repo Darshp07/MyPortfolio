@@ -1,0 +1,37 @@
+.scrollTop {
+
+    position: fixed;
+
+    bottom: 40px;
+
+    right: 40px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #6366f1;
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    z-index: 999;
+
+    transition: .4s;
+
+}
+
+.scrollTop:hover {
+
+    transform: translateY(-8px);
+
+    background: #38bdf8;
+
+}

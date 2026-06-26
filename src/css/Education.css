@@ -1,0 +1,123 @@
+.education {
+
+    padding: 120px 10%;
+
+}
+
+.education h2 {
+
+    text-align: center;
+
+    font-size: 45px;
+
+    margin-bottom: 60px;
+
+}
+
+.education-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+
+}
+
+.edu-card {
+
+    display: flex;
+
+    gap: 30px;
+
+    background: #ffffff10;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(10px);
+
+    transition: .4s;
+
+}
+
+.edu-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 45px rgba(99, 102, 241, .25);
+
+}
+
+.edu-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #6366f1;
+
+    font-size: 30px;
+
+    color: white;
+
+    flex-shrink: 0;
+
+}
+
+.edu-card h3 {
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+.edu-card h4 {
+
+    color: #38bdf8;
+
+    margin-bottom: 10px;
+
+}
+
+.edu-card span {
+
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: #bdbdbd;
+
+}
+
+.edu-card p {
+
+    line-height: 28px;
+
+    color: #ddd;
+
+}
+
+@media(max-width:768px) {
+
+    .edu-card {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+
+    }
+
+}
